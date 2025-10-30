@@ -1,0 +1,32 @@
+# Phase 1: Data Preprocessing Dependencies
+pandas==2.2.3
+openpyxl==3.1.5
+
+# LangChain Core
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-chroma
+
+# Phase 2: RAG Pipeline Dependencies
+chromadb==0.5.23
+sentence-transformers==3.3.1
+
+# Phase 3: LangGraph Workflow Dependencies
+langgraph==0.2.50
+langchain-anthropic
+langchain-google-genai
+
+# Environment Variables
+python-dotenv
+
+# Testing
+pytest==8.3.4
+
+# Phase 4: Streamlit UI Dependencies
+streamlit>=1.30.0
+
+# Development Tools (Optional)
+black==24.10.0
+ruff==0.8.4
